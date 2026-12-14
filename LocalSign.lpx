@@ -1,4 +1,4 @@
 #!name=LocalSign 京东
-#!desc=需先导入本地 LocalSign.js，使用 BoxJs 配置。每天 09:15 运行
+#!desc=在线版 0.1.1，使用 BoxJs 配置。每天 09:15 运行
 [Script]
-cron "15 9 * * *" script-path=LocalSign.js, timeout=180, tag=LocalSign
+cron "15 9 * * *" script-path=https://raw.githubusercontent.com/KlpefFreeMber/LocalSign/deba72e238c281c99ffc1411cfe71bb790fdf1bb/LocalSign.js, timeout=180, tag=LocalSign

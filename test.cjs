@@ -6,7 +6,7 @@ const app = JSON.parse(fs.readFileSync('LocalSign.boxjs.json')).apps[0]
 const base = Object.fromEntries(app.settings.map(s=>[s.id.slice(10),String(s.val)]))
 assert.equal(app.keys.length,new Set(app.keys).size)
 assert.equal(base.bean,'true')
-assert(fs.readFileSync('LocalSign.lpx','utf8').includes('script-path=LocalSign.js'))
+assert(fs.readFileSync('LocalSign.lpx','utf8').includes('script-path=https://raw.githubusercontent.com/KlpefFreeMber/LocalSign/deba72e238c281c99ffc1411cfe71bb790fdf1bb/LocalSign.js'))
 const cookie = 'pin=secret;wq_uin=A;wq_skey=B;sdtoken=C;3AB9D23F7A4B3CSS=D'
 const user = {...base,on1:'true',cookie1:cookie}
 const home = n=>({code:'0',data:{bizCode:0,result:{bottleWater:n,waterGramSingleTime:10}}})
