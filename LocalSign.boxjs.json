@@ -1,0 +1,130 @@
+{
+  "id": "localsign.sub",
+  "name": "LocalSign",
+  "author": "LocalSign",
+  "apps": [
+    {
+      "id": "localsign.jd",
+      "name": "京东 · LocalSign",
+      "keys": [
+        "localsign.bean",
+        "localsign.summary",
+        "localsign.on1",
+        "localsign.cookie1",
+        "localsign.eid1",
+        "localsign.gift1",
+        "localsign.award1",
+        "localsign.area1",
+        "localsign.water1",
+        "localsign.on2",
+        "localsign.cookie2",
+        "localsign.eid2",
+        "localsign.gift2",
+        "localsign.award2",
+        "localsign.area2",
+        "localsign.water2"
+      ],
+      "settings": [
+        {
+          "id": "localsign.bean",
+          "name": "提醒打开京豆页面（手动签到）",
+          "val": true,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.summary",
+          "name": "成功时也通知",
+          "val": true,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.on1",
+          "name": "启用农场账号 1",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.cookie1",
+          "name": "账号 1 微信京东小程序农场 Cookie（本机明文）",
+          "val": "",
+          "type": "textarea"
+        },
+        {
+          "id": "localsign.eid1",
+          "name": "账号 1 EID（Cookie 已含时留空）",
+          "val": "",
+          "type": "text"
+        },
+        {
+          "id": "localsign.gift1",
+          "name": "账号 1 尝试领取每日水滴",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.award1",
+          "name": "账号 1 领取一项已就绪任务奖励",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.area1",
+          "name": "账号 1 本人地区编码（仅任务奖励需要）",
+          "val": "",
+          "type": "text"
+        },
+        {
+          "id": "localsign.water1",
+          "name": "账号 1 每日最多浇水次数 0–3",
+          "val": "0",
+          "type": "text"
+        },
+        {
+          "id": "localsign.on2",
+          "name": "启用农场账号 2",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.cookie2",
+          "name": "账号 2 微信京东小程序农场 Cookie（本机明文）",
+          "val": "",
+          "type": "textarea"
+        },
+        {
+          "id": "localsign.eid2",
+          "name": "账号 2 EID（Cookie 已含时留空）",
+          "val": "",
+          "type": "text"
+        },
+        {
+          "id": "localsign.gift2",
+          "name": "账号 2 尝试领取每日水滴",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.award2",
+          "name": "账号 2 领取一项已就绪任务奖励",
+          "val": false,
+          "type": "boolean"
+        },
+        {
+          "id": "localsign.area2",
+          "name": "账号 2 本人地区编码（仅任务奖励需要）",
+          "val": "",
+          "type": "text"
+        },
+        {
+          "id": "localsign.water2",
+          "name": "账号 2 每日最多浇水次数 0–3",
+          "val": "0",
+          "type": "text"
+        }
+      ],
+      "descs_html": [
+        "实验版。首次仅开启账号，保留所有写操作关闭。不要同步或分享备份。"
+      ]
+    }
+  ]
+}
